@@ -1105,3 +1105,18 @@ html:not(.js) .reveal { opacity: 1; translate: none; transform: none; }
   body { background: #fff; color: #000; }
   .app, .app__body { background: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
+
+/* Minimal AI APPS home: header, four projects, quiet footer. */
+.topbar { position: relative; background: rgba(5, 7, 15, .78); }
+.topbar__inner { min-height: 74px; justify-content: center; }
+.brand { font-family: var(--font-en); font-size: 1.25rem; font-weight: 700; letter-spacing: .08em; }
+.apps-only { padding-top: clamp(28px, 6vh, 64px); padding-bottom: clamp(36px, 7vh, 76px); }
+.apps { margin-top: 0; }
+.footer { padding-block: 18px; }
+.footer__inner { min-height: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--ink-3); font-size: .85rem; }
+@media (max-width: 600px) {
+  .topbar__inner { min-height: 62px; }
+  .apps-only { padding-top: 22px; }
+  .footer__inner { justify-content: center; }
+  .footer__inner span + span { display: none; }
+}

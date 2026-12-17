@@ -3,124 +3,28 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>جِدّی‌اَپس — چهار اپ کوچک و کاربردی که واقعاً کار می‌کنند</title>
-  <meta name="description" content="مجموعه‌ی اپ‌های فارسی و رایگان محمدرضا جدی: ابزاردان (۱۰۰+ ابزار آنلاین)، هواچه (هوای هر شهر)، شب‌بازی (بازی‌های دورهمی) و بازار امروز (نرخ لحظه‌ای ارز، طلا و رمزارز). بدون نصب، بدون حساب کاربری." />
+  <title>AI APPS — اپ‌های من</title>
+  <meta name="description" content="چهار اپ فارسی کاربردی: ابزاردان، هواچه، شب‌بازی و بازار امروز." />
   <meta name="theme-color" content="#05070f" />
   <meta name="color-scheme" content="dark" />
-  <meta name="author" content="MohammadReza Jeddi" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="fa_IR" />
-  <meta property="og:site_name" content="جِدّی‌اَپس" />
-  <meta property="og:title" content="جِدّی‌اَپس — چهار اپ کوچک و کاربردی" />
-  <meta property="og:description" content="ابزاردان، هواچه، شب‌بازی و بازار امروز — چهار اپ فارسی، رایگان و بدون نصب." />
-  <meta property="og:image" content="https://mrjeddi75.github.io/Landing/assets/icons/og-cover.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="جِدّی‌اَپس — چهار اپ کوچک و کاربردی" />
-  <meta name="twitter:description" content="ابزاردان، هواچه، شب‌بازی و بازار امروز — چهار اپ فارسی، رایگان و بدون نصب." />
-  <meta name="twitter:image" content="https://mrjeddi75.github.io/Landing/assets/icons/og-cover.png" />
-
   <link rel="canonical" href="https://mrjeddi75.github.io/Landing/" />
-  <meta property="og:url" content="https://mrjeddi75.github.io/Landing/" />
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="manifest" href="manifest.webmanifest" />
-
-  <!-- Critical: paint the dark canvas & hide reveal elements before CSS arrives -->
-  <style>
-    html { background: #05070f; }
-    .app, .reveal { opacity: 0; }
-  </style>
   <link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/style.css" />
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-
-  <!-- Ambient stage -->
-  <div class="stage" aria-hidden="true">
-    <div class="aurora aurora--a"></div>
-    <div class="aurora aurora--b"></div>
-    <div class="aurora aurora--c"></div>
-    <div class="grid-lines"></div>
-  </div>
-  <div class="spotlight" aria-hidden="true"></div>
-
-  <a class="skip" href="#apps">پرش به فهرست اپ‌ها</a>
-
-  <!-- Header -->
-  <header class="topbar" id="topbar">
+  <a class="skip" href="#apps">رفتن به اپ‌ها</a>
+  <header class="topbar">
     <div class="container topbar__inner">
-      <a class="brand" href="#top" aria-label="جِدّی‌اَپس — خانه">
-        <img class="brand__mark" src="assets/icons/favicon.svg" width="34" height="34" alt="" />
-        <span>جِدّی‌اَپس</span>
-        <i class="brand__dot" aria-hidden="true"></i>
-      </a>
-      <nav class="topbar__nav" aria-label="ناوبری اصلی">
-        <a class="topbar__link" href="#apps">اپ‌ها</a>
-        <a class="topbar__link" href="#about">درباره</a>
-        <a class="gh-btn" href="https://github.com/mrjeddi75" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-          <span>GitHub</span>
-        </a>
-      </nav>
+      <a class="brand" href="#top" aria-label="AI APPS، خانه"><span>AI APPS</span></a>
     </div>
   </header>
-
   <main id="top">
-
-    <!-- Hero -->
-    <section class="hero container">
-      <span class="eyebrow reveal"><i aria-hidden="true"></i> چهار اپ، یک آدم، بدون هیچ تبلیغی</span>
-      <h1 class="reveal" style="--d: 90ms">اپ‌های کوچک،<br /><span class="grad">کارِ بزرگ</span></h1>
-
-      <!-- Decorative 3D fan of the four app icons (names are announced in the cards below) -->
-      <div class="fan reveal" style="--d: 140ms" aria-hidden="true">
-        <div class="fan__glow"></div>
-        <div class="fan__item" data-app="abzardan" style="--i: 0"><div class="fan__tile"><img src="assets/icons/abzardan-256.webp" width="128" height="128" alt="" /></div></div>
-        <div class="fan__item" data-app="havache" style="--i: 1"><div class="fan__tile"><img src="assets/icons/havache-256.webp" width="128" height="128" alt="" /></div></div>
-        <div class="fan__item" data-app="shabbazi" style="--i: 2"><div class="fan__tile"><img src="assets/icons/shabbazi-256.webp" width="128" height="128" alt="" /></div></div>
-        <div class="fan__item" data-app="zarlive" style="--i: 3"><div class="fan__tile"><img src="assets/icons/zarlive-256.webp" width="128" height="128" alt="" /></div></div>
-      </div>
-
-      <p class="lead reveal" style="--d: 220ms">
-        چهار ابزار فارسی که <b>بدون نصب</b>، <b>بدون ثبت‌نام</b> و بدون هزینه باز می‌شوند؛
-        روی هر گوشی و مرورگری، حتی وقتی اینترنت‌تان کند است. یکی‌شان را انتخاب کنید و شروع کنید.
-      </p>
-      <div class="hero__meta reveal" style="--d: 300ms">
-        <span class="pill">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 8.2 8 9 4.6-.8 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
-          رایگان و متن‌باز
-        </span>
-        <span class="pill">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>
-          کار در مرورگر، بدون سرور
-        </span>
-        <span class="pill">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
-          قابل نصب روی گوشی (PWA)
-        </span>
-      </div>
-      <a class="scroll-cue reveal" style="--d: 360ms" href="#apps">
-        <span aria-hidden="true"></span>
-        پایین‌تر را ببینید
-      </a>
-    </section>
-
-    <!-- Apps -->
-    <section class="section container" id="apps" aria-labelledby="apps-title">
-      <div class="section__head reveal">
-        <div>
-          <h2 id="apps-title">چهار اپ، هر کدام یک دنیا</h2>
-          <p>روی هر کارت بزنید تا مستقیم باز شود.</p>
-        </div>
-        <span class="section__index ltr" aria-hidden="true">01 / APPS</span>
-      </div>
-
+    <section class="section container apps-only" id="apps" aria-label="اپلیکیشن‌ها">
       <div class="apps">
 
         <!-- 01 · Abzardan -->
@@ -309,78 +213,8 @@
 
       </div>
     </section>
-
-    <!-- Stats -->
-    <section class="container" aria-label="در یک نگاه">
-      <div class="stats reveal">
-        <div class="stat"><b data-count="4">۴</b><span>اپ فارسی و رایگان</span></div>
-        <div class="stat"><b data-count="100" data-suffix="+" dir="ltr">۱۰۰+</b><span>ابزار آنلاین</span></div>
-        <div class="stat"><b data-count="8">۸</b><span>بازی دورهمی</span></div>
-        <div class="stat"><b data-count="60" data-suffix=" ثانیه">۶۰ ثانیه</b><span>بروزرسانی بازار</span></div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section class="section container" id="about" aria-labelledby="about-title">
-      <div class="section__head reveal">
-        <div>
-          <h2 id="about-title">چرا این چهار اپ؟</h2>
-          <p>یک اندازه فلسفه‌ی مشترک، پشت همه‌شان.</p>
-        </div>
-        <span class="section__index ltr" aria-hidden="true">02 / ABOUT</span>
-      </div>
-      <div class="principles">
-        <div class="principle reveal" style="--d: 0ms">
-          <div class="principle__ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>
-          </div>
-          <h3>سریع و بی‌دردسر</h3>
-          <p>بدون نصب، بدون ثبت‌نام و بدون تبلیغ. باز می‌شود، کارتان را انجام می‌دهید، تمام.</p>
-        </div>
-        <div class="principle reveal" style="--d: 110ms">
-          <div class="principle__ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-          </div>
-          <h3>خصوصی و در مرورگر شما</h3>
-          <p>محاسبه‌ها و داده‌هایتان همان‌جا در دستگاه خودتان می‌مانند؛ چیزی به سرور ما فرستاده نمی‌شود.</p>
-        </div>
-        <div class="principle reveal" style="--d: 220ms">
-          <div class="principle__ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 2.6 4.2 5.6 4.2 9s-1.4 6.4-4.2 9c-2.8-2.6-4.2-5.6-4.2-9S9.2 5.6 12 3Z"/></svg>
-          </div>
-          <h3>فارسی، راست‌چین، مال خودمان</h3>
-          <p>طراحی از روز اول برای فارسی و راست‌چین ساخته شده؛ نه یک ترجمه‌ی افتان‌وخیزان.</p>
-        </div>
-      </div>
-    </section>
-
   </main>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__who">
-        <img class="brand__mark" src="assets/icons/favicon.svg" width="34" height="34" alt="" loading="lazy" />
-        <span>ساخته‌ی <b>محمدرضا جدی</b> — با کمی کد و کلی ذوق</span>
-      </div>
-      <nav class="footer__links" aria-label="لینک‌های پروژه">
-        <a href="https://github.com/mrjeddi75/Abzardan" target="_blank" rel="noopener">ابزاردان</a>
-        <a href="https://github.com/mrjeddi75/Havache" target="_blank" rel="noopener">هواچه</a>
-        <a href="https://github.com/mrjeddi75/shabbazi" target="_blank" rel="noopener">شب‌بازی</a>
-        <a href="https://github.com/mrjeddi75/zar-live" target="_blank" rel="noopener">بازار امروز</a>
-        <a href="https://github.com/mrjeddi75" target="_blank" rel="noopener">همه‌ی ریپوها</a>
-      </nav>
-      <a class="to-top" href="#top">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg>
-        برگشت به بالا
-      </a>
-      <p class="footer__fine">
-        همه‌ی اپ‌ها رایگان‌اند و روی GitHub Pages میزبانی می‌شوند؛ فونت‌ها هم محلی هستند، پس این صفحه به هیچ سرویس بیرونی وابسته نیست.
-        <span class="heart" aria-hidden="true">♥</span>
-      </p>
-    </div>
-  </footer>
-
+  <footer class="footer"><div class="container footer__inner"><span>AI APPS</span><span>چهار اپ، یک‌جا</span></div></footer>
   <script src="assets/js/app.js" defer></script>
 </body>
 </html>

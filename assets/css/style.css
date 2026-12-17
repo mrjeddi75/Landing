@@ -1120,3 +1120,32 @@ html:not(.js) .reveal { opacity: 1; translate: none; transform: none; }
   .footer__inner { justify-content: center; }
   .footer__inner span + span { display: none; }
 }
+
+/* Mobile-first refinements for the four app cards */
+@media (max-width: 600px) {
+  .apps-only { width: min(100% - 24px, 480px); padding-top: 16px; padding-bottom: 24px; }
+  .apps { gap: 14px; }
+  .app { border-radius: 23px; }
+  .app__body { gap: 13px; padding: 17px; border-radius: 22px; }
+  .app__tag { padding: 4px 9px; font-size: .7rem; }
+  .app__num { font-size: .72rem; }
+  .app__id { gap: 13px; }
+  .app__icon, .app__icon img { width: 76px; height: 76px; }
+  .app__titles h3 { font-size: 1.2rem; }
+  .app__desc { margin: 0; font-size: .84rem; line-height: 1.8; }
+  .app__chips { gap: 6px; }
+  .chip { padding: 4px 8px; font-size: .69rem; }
+  .app__foot { gap: 8px; flex-wrap: wrap; }
+  .app__foot .btn { min-height: 40px; padding: 8px 12px; font-size: .78rem; }
+  .app__foot .btn--primary { flex: 1 1 100%; justify-content: center; }
+  .app__foot .btn--ghost { flex: 1; justify-content: center; }
+  .app__foot .app__go { flex: 1; justify-content: center; }
+  .footer { margin-top: 0; padding-block: 14px 18px; }
+  .footer__inner { justify-content: center; font-size: .78rem; }
+}
+@media (max-width: 360px) {
+  .apps-only { width: calc(100% - 20px); }
+  .app__body { padding: 14px; }
+  .app__icon, .app__icon img { width: 64px; height: 64px; }
+  .app__foot .btn { padding-inline: 9px; }
+}

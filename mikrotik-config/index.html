@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d13">
+  <meta name="description" content="ابزار محلی و رایگان برای ساخت و بررسی اولیه‌ی کانفیگ پایه و VLAN در MikroTik RouterOS.">
+  <title>سازنده کانفیگ MikroTik | NetKit</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#builder">رفتن به فرم ساخت کانفیگ</a>
+  <header class="topbar">
+    <a class="brand" href="../" aria-label="بازگشت به AI APPS"><span class="brand-mark" aria-hidden="true">N</span><span>NETKIT <small>MIKROTIK CONFIG BUILDER</small></span></a>
+    <span class="privacy"><i></i> پردازش کامل در مرورگر شما</span>
+  </header>
+  <main id="builder" class="layout">
+    <section class="intro">
+      <div class="eyebrow"><span></span> ابزار شبکه · نسخه‌ی اولیه</div>
+      <h1>کانفیگ روتر،<br><em>با اطمینان بیشتر.</em></h1>
+      <p>سناریو را انتخاب کنید، ورودی‌ها را بررسی کنید و خروجی RouterOS را قبل از اجرا خط‌به‌خط مرور کنید. هیچ اطلاعاتی ارسال یا ذخیره نمی‌شود.</p>
+      <div class="trust-row"><span>بدون حساب کاربری</span><span>بدون ارسال اطلاعات</span><span>خروجی قابل بازبینی</span></div>
+    </section>
+
+    <section class="workbench" aria-label="سازنده کانفیگ">
+      <div class="tabs" role="tablist" aria-label="نوع کانفیگ">
+        <button class="tab active" id="tab-basic" type="button" role="tab" aria-selected="true" aria-controls="panel-basic" data-mode="basic">راه‌اندازی پایه</button>
+        <button class="tab" id="tab-vlan" type="button" role="tab" aria-selected="false" aria-controls="panel-vlan" data-mode="vlan">یک VLAN</button>
+      </div>
+      <form id="config-form" novalidate>
+        <div class="panel active" id="panel-basic" role="tabpanel" aria-labelledby="tab-basic">
+          <div class="panel-heading"><div><span class="step">سناریو ۰۱</span><h2>راه‌اندازی پایه</h2></div><span class="panel-icon">01</span></div>
+          <p class="panel-note">برای روتر تازه/پیکربندی پاک: WAN با DHCP؛ یک LAN با Bridge و DHCP Server، DNS و NAT خروجی. روی روتر در حال استفاده اجرا نکنید مگر پس از تطبیق کامل.</p>
+          <div class="fields">
+            <label>نام روتر <span class="hint">حروف لاتین، عدد و - _ .</span><input name="identity" value="MikroTik" maxlength="32" autocomplete="off" required></label>
+            <div class="field-pair">
+              <label>اینترفیس WAN<input name="wan" value="ether1" maxlength="32" autocomplete="off" required></label>
+              <label>نام Bridge LAN<input name="bridge" value="bridge-LAN" maxlength="32" autocomplete="off" required></label>
+            </div>
+            <label>پورت‌های LAN <span class="hint">با کاما جدا کنید</span><input name="lanPorts" value="ether2,ether3,ether4,ether5" autocomplete="off" required></label>
+            <div class="field-pair">
+              <label>آدرس شبکه (CIDR)<input name="cidr" value="192.168.88.1/24" inputmode="decimal" autocomplete="off" required></label>
+              <label>DNS برای کلاینت‌ها<input name="dns" value="1.1.1.1,8.8.8.8" inputmode="decimal" autocomplete="off" required></label>
+            </div>
+            <div class="field-pair">
+              <label>شروع DHCP<input name="poolStart" value="192.168.88.100" inputmode="decimal" autocomplete="off" required></label>
+              <label>پایان DHCP<input name="poolEnd" value="192.168.88.200" inputmode="decimal" autocomplete="off" required></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-vlan" role="tabpanel" aria-labelledby="tab-vlan" hidden>
+          <div class="panel-heading"><div><span class="step">سناریو ۰۲</span><h2>شبکه‌ی یک VLAN</h2></div><span class="panel-icon">02</span></div>
+          <p class="panel-note">یک پورت trunk tagged و یک پورت access untagged به‌همراه IP و DHCP روی VLAN.</p>
+          <div class="warning"><b>احتیاط:</b> فعال‌کردن VLAN filtering ممکن است اتصال مدیریتی را قطع کند. حتماً Safe Mode و دسترسی محلی/کنسول داشته باشید و پیکربندی را روی روتر آزمایش کنید.</div>
+          <div class="fields">
+            <div class="field-pair">
+              <label>نام Bridge<input name="vBridge" value="bridge-LAN" maxlength="32" autocomplete="off" required></label>
+              <label>شناسه VLAN <span class="hint">۱ تا ۴۰۹۴</span><input name="vlanId" value="10" inputmode="numeric" required></label>
+            </div>
+            <div class="field-pair">
+              <label>پورت trunk<input name="trunk" value="ether2" maxlength="32" autocomplete="off" required></label>
+              <label>پورت access<input name="access" value="ether3" maxlength="32" autocomplete="off" required></label>
+            </div>
+            <div class="field-pair">
+              <label>آدرس VLAN (CIDR)<input name="vCidr" value="192.168.10.1/24" inputmode="decimal" required></label>
+              <label>DNS برای کلاینت‌ها<input name="vDns" value="1.1.1.1,8.8.8.8" inputmode="decimal" required></label>
+            </div>
+            <div class="field-pair">
+              <label>شروع DHCP<input name="vPoolStart" value="192.168.10.100" inputmode="decimal" required></label>
+              <label>پایان DHCP<input name="vPoolEnd" value="192.168.10.200" inputmode="decimal" required></label>
+            </div>
+          </div>
+        </div>
+        <div class="form-bottom"><p>خروجی قبل از اجرا باید توسط مدیر شبکه بازبینی شود.</p><button class="generate" type="submit">ساخت و بررسی کانفیگ <span aria-hidden="true">←</span></button></div>
+        <div id="errors" class="errors" role="alert" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+    <section class="output" aria-label="خروجی کانفیگ">
+      <div class="output-head"><div><span class="step">PREVIEW · ROUTEROS</span><h2>پیش‌نمایش خروجی</h2></div><label class="version">نسخه<select id="ros-version" aria-label="نسخه RouterOS"><option value="7">RouterOS v7</option><option value="6">RouterOS v6</option></select></label></div>
+      <div id="status" class="status" role="status" aria-live="polite">فرم را بررسی و دکمه‌ی ساخت را انتخاب کنید.</div>
+      <pre class="code-wrap"><code id="output-code" dir="ltr"># خروجی پس از اعتبارسنجی ورودی‌ها اینجا نمایش داده می‌شود.
+# برای اجرای امن، ابتدا روی دستگاه آزمایشی بررسی کنید.</code></pre>
+      <div class="output-actions"><button id="copy" type="button" disabled>کپی کانفیگ</button><button id="download" type="button" disabled>دانلود ‎.rsc</button></div>
+      <p class="disclaimer">این ابزار اتصال یا اجرای خودکار روی روتر ندارد. خروجی تضمین‌شده برای همه‌ی مدل‌ها و نسخه‌ها نیست؛ پیش از اعمال، بکاپ بگیرید و آن را با مستندات MikroTik و توپولوژی خود تطبیق دهید.</p>
+    </section>
+  </main>
+  <footer><span>NETKIT · نسخه‌ی آزمایشی ۰.۱</span><span>ساخته‌شده برای بازبینی، نه اجرای کورکورانه</span></footer>
+</body>
+</html>

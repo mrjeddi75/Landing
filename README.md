@@ -22,7 +22,8 @@
 - `assets/js/app.js` — تعاملات کارت‌ها
 - `assets/icons/` — آیکن‌های اپ‌ها و آیکن‌های PWA
 - `manifest.webmanifest` — تنظیمات نصب PWA
-- `.github/workflows/pages.yml` — انتشار روی GitHub Pages
+- `mikrotik-config/` — نمونه‌ی اولیه‌ی سازنده‌ی کانفیگ MikroTik (فاز اول)
+- `.github/workflows/pages.yml` — انتشار روی GitHub Pages؛ ابزار در مسیر `/mikrotik-config/` قرار می‌گیرد
 
 ## اجرای محلی
 

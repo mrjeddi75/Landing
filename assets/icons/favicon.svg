@@ -21,5 +21,4 @@
   <rect x="34" y="11" width="19" height="19" rx="6" fill="url(#b)"/>
   <rect x="11" y="34" width="19" height="19" rx="6" fill="url(#c)"/>
   <rect x="34" y="34" width="19" height="19" rx="6" fill="url(#d)"/>
-  <rect x="11" y="11" width="19" height="19" rx="6" fill="url(#shine)" opacity="0"/>
 </svg>
